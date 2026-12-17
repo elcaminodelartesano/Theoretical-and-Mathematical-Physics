@@ -1,6 +1,5 @@
 # Monograph No. I — Holographic Emergence of Spacetime and Mass via Non-Orientable Topology
 ### *A Tripartite Model of Discrete Information, Fluid-Gravity Duality, and Optical Phase*
-> 🌐 *[Leer presentación en Español (README_ES.md)](README_ES.md)*
 
 > **Author:** José A. Márquez Adán (*Independent Researcher — Theoretical Physics and Complex Systems*)  
 > **Series:** *Series of Monographs in Theoretical and Mathematical Physics* — **Volume I**  
