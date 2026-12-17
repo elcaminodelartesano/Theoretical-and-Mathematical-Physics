@@ -70,10 +70,3 @@ All volumes are being deposited progressively in open access with **DOI** identi
 ## How to Cite This Series
 
 > Márquez Adán, J. A. (2026–2027). *Series of Monographs in Theoretical and Mathematical Physics: Non-Orientable Toroidal Topology and Physical Emergence (Volumes I–VII)*. Zenodo / GitHub.
-```
-
-Usa el código con precaución.
-
-Si quieres, puedo ayudarte ahora con cualquiera de los siguientes pasos para lanzar tu repositorio:
-
-Un **borrador de correo/mensaje breve en inglés** para presentarle el Manifiesto y el Monográfico V al **Dr. Branko Furst**La **traducción al inglés del Monográfico N.º I** (el único que falta para que toda la serie esté completa en ambos idiomas)La estructura recomendada de **carpetas y archivos** para dejar impecable tu repositorio de GitHub
