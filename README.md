@@ -2,10 +2,10 @@
 # Ten Open Enigmas of Contemporary Physics
 **Presentation of the *Series of Monographs in Theoretical and Mathematical Physics* (Volumes I–VII + Technical Appendix)**
 
+> 🌐 *[Leer presentación en Español (README_ES.md)](README_ES.md)*
 > **Author:** José A. Márquez Adán (*Independent Researcher — Theoretical Physics and Complex Systems*, Olivar de Campoo, Málaga, Spain)  
 > **Publication Status:** Ongoing (December 2026 – February 2027)
 > 
-> 🌐 *[Leer presentación en Español (README_ES.md)](README_ES.md)*
 ---
 
 ## Introduction: In Search of a Singularity-Free Geometry
